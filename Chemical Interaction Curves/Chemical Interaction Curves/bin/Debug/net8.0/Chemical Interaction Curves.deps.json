@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Chemical Interaction Curves/1.0.0": {
+        "runtime": {
+          "Chemical Interaction Curves.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Chemical Interaction Curves/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\bin\Debug\net9.0\ChemCurvesApp.exe
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\bin\Debug\net9.0\ChemCurvesApp.deps.json
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\bin\Debug\net9.0\ChemCurvesApp.runtimeconfig.json
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\bin\Debug\net9.0\ChemCurvesApp.dll
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\bin\Debug\net9.0\ChemCurvesApp.pdb
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ChemCurvesApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ChemCurvesApp.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ChemCurvesApp.AssemblyInfo.cs
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ChemCurvesApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ChemCurvesApp.dll
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\refint\ChemCurvesApp.dll
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ChemCurvesApp.pdb
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ChemCurvesApp.genruntimeconfig.cache
+C:\Users\Dell\source\repos\Chemical Interaction Curves\ChemCurvesApp\obj\Debug\net9.0\ref\ChemCurvesApp.dll

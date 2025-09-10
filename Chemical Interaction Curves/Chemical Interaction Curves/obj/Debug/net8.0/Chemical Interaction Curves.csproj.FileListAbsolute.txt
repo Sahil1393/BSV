@@ -1,0 +1,42 @@
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.exe
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.deps.json
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.runtimeconfig.json
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.dll
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.pdb
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.AssemblyInfoInputs.cache
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.AssemblyInfo.cs
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.csproj.CoreCompileInputs.cache
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.dll
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\refint\Chemical Interaction Curves.dll
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.pdb
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.genruntimeconfig.cache
+C:\Users\Dell\source\repos\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\ref\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.exe
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.deps.json
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.runtimeconfig.json
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.pdb
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.AssemblyInfoInputs.cache
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.AssemblyInfo.cs
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\refint\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.pdb
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.genruntimeconfig.cache
+C:\Users\Dell\Downloads\Chemical Interaction Curves\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\ref\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.exe
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.deps.json
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.runtimeconfig.json
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\bin\Debug\net8.0\Chemical Interaction Curves.pdb
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.AssemblyInfoInputs.cache
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.AssemblyInfo.cs
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\refint\Chemical Interaction Curves.dll
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.pdb
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\Chemical Interaction Curves.genruntimeconfig.cache
+C:\Users\Dell\Downloads\vbs\Chemical Interaction Curves\Chemical Interaction Curves\obj\Debug\net8.0\ref\Chemical Interaction Curves.dll
